@@ -34,8 +34,7 @@ Foram implementados o <strong>fluxo principal</strong> e os fluxos alternativos 
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Diagramas (versão implementada)</h1>
-<p>Os diagramas da fase de projeto foram mantidos. A implementação apenas acrescentou a <strong>fronteira</strong> (<code>TelaAssinatura</code>), que no diagrama anterior estava implícita na comunicação do Assinante com o controlador, e a classe de persistência <code>RepositorioAssinaturas</code>. Os ajustes estão listados na página <a href="https://claude.ai/chat/Correspondencia-UML-Codigo">Correspondência UML ↔ Código</a>.</p>
-<h2>1. Diagrama de sequência — Fluxo principal (com a fronteira)</h2>
+<p>Os diagramas da fase de projeto foram mantidos. A implementação apenas acrescentou a <strong>fronteira</strong> (<code>TelaAssinatura</code>), que no diagrama anterior estava implícita na comunicação do Assinante com o controlador, e a classe de persistência <code>RepositorioAssinaturas</code>. Diagrama de sequência — Fluxo principal (com a fronteira)</h2>
 <pre><code class="language-mermaid">sequenceDiagram
     actor A as Assinante
     participant T as :TelaAssinatura
