@@ -19,8 +19,8 @@ Persistência | Arquivos CSV usados e seus formatos
 <h2 dir="ltr">Links da entrega</h2>
 
 <ul dir="ltr">
-<li><strong>Código-fonte e README (como executar):</strong> [colar aqui o link do repositório]</li>
-<li><strong>Vídeo de explicação:</strong> [colar aqui o link do vídeo]</li>
+<li><strong>Código-fonte e README (como executar):</strong> https://github.com/biasdbianco-web/parte-4-proj-de-software-</li>
+<li><strong>Vídeo de explicação:</strong> https://drive.google.com/file/d/1nRyOy5-hWgnRBJrtLJeWVOplh53IqKn5/view?usp=drive_link </li>
 </ul>
 
 <h2 dir="ltr" style="">Resumo</h2>
