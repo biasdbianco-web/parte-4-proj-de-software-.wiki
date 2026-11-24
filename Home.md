@@ -20,7 +20,7 @@ Persistência | Arquivos CSV usados e seus formatos
 
 <ul dir="ltr">
 <li><strong>Código-fonte e README (como executar):</strong> https://github.com/biasdbianco-web/parte-4-proj-de-software-</li>
-<li><strong>Vídeo de explicação:</strong> https://drive.google.com/file/d/1nRyOy5-hWgnRBJrtLJeWVOplh53IqKn5/view?usp=drive_link </li>
+<li><strong>Vídeo de explicação:</strong> https://drive.google.com/file/d/1sVeer9ZuMxE9vUtpy7h1edMrFScj7Mqg/view?usp=sharing </li>
 </ul>
 
 <h2 dir="ltr" style="">Resumo</h2>
